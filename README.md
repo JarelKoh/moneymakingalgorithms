@@ -1,0 +1,2 @@
+# moneymakingalgorithms
+Make money please
